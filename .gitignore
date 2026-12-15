@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+asheville_lodging_pricing/data/
+*.csv
+*.csv.gz
+.Rhistory
+.RData
